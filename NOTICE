@@ -1,0 +1,63 @@
+Nioh 3 Save Editor for xcsave
+=============================
+
+Independent local adaptation. Not an official release by the upstream authors.
+
+Character fields, inventory and scroll layouts, checksums and item/effect tables:
+alfizari / Nioh-3-Save-Editor, Apache License 2.0 (see LICENSE).
+https://github.com/alfizari/Nioh-3-Save-Editor/tree/1f7ee1ad9bee31097ee07c6eb458cd23b1d25017
+The upstream credits Darkksss1 (https://www.nexusmods.com/nioh3/mods/6),
+pawREP and https://scrolls.amrita.tools/. The two JSON tables are unmodified.
+The Python UI and file operations are replaced by a Go standard editor service,
+tag-based record lookup, validation and transactional writes.
+
+PC save format and codec (pc.go):
+https://github.com/fosiacat/ps5-save-to-pc/blob/b544772977b4cbcb3bdfee3879eaa6fc9d1745b0/nioh3.go
+https://github.com/mi5hmash/KatanaSaveDataResigner/tree/4c90a2b388438cb27a9752e6eab7333257de215f
+Only the PC stream codec is adapted. No account changes or conversion.
+The writer preserves the original header and unused bytes.
+
+MIT License
+
+Copyright (c) 2026 fosiacat
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+MIT License
+
+Copyright (c) 2026 Michał Gębicki
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

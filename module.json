@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 2,
+  "id": "nioh3-save-editor",
+  "name": "仁王 3 存档编辑器",
+  "shortName": "仁王 3",
+  "version": "1.0.1",
+  "minHostVersion": "0.1.0",
+  "ui": "editor",
+  "workspaceMode": "optional",
+  "authors": [{"name": "Nioh 3 Save Editor · 本地适配（原作 alfizari）", "url": "https://github.com/alfizari/Nioh-3-Save-Editor"}],
+  "language": "Go",
+  "license": "Apache-2.0 AND MIT",
+  "description": "编辑《仁王 3》的精华、金钱、七项能力、道具、仓库、装备与绘卷。支持 PC 本地角色和 PS5 单槽、单游戏、全部解密工作区，逐个镜像核验存档。",
+  "platforms": ["pc", "ps5"],
+  "titleIds": ["PPSA32786", "PPSA32785", "PPSA28217"],
+  "gameNames": {
+    "PPSA32786": "仁王 3",
+    "PPSA32785": "仁王 3",
+    "PPSA28217": "仁王 3"
+  },
+  "capabilities": ["edit", "inspect", "verify"],
+  "assets": {"cover": "assets/cover.png", "icon": "assets/icon.png"},
+  "permissions": [
+    "核对所选 PS5 工作区中每个仁王 3 镜像的 param.sfo，仅修改对应角色 APP.BIN，保留原始备份与系统文件。",
+    "读取本机仁王 3 存档或指定的存档，默认另存副本。可选择备份后写回。",
+    "在模块数据目录保存副本、备份和用户选择导出的物品清单。仅监听本机回环地址。"
+  ],
+  "entry": {
+    "type": "external",
+    "command": "bin/nioh3-editor.exe",
+    "workingDir": ".",
+    "url": "http://127.0.0.1:{port}/",
+    "openMode": "embedded",
+    "readyTimeoutSeconds": 60
+  }
+}
